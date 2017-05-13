@@ -1,6 +1,7 @@
 # Ideensammlung
 
-- Zufälliger Bild-Generator für Kegel-Bilder als Strafe für jedes Kegeln, so dass es bei jedem Kegeln neue Strafbilder gibt
+## Soll und Kann unterscheidungen
+### Soll
 - Gruppenfunktion
 - Member-Zuordnungen
 - Spieldatenerfassung (Strafen)
@@ -8,12 +9,16 @@
   - Global und Lokal
 - Statistikausführung
   - Live-Statistiken (so dass manche Strafen an Spielern zB dauerhaft angezeigt werden)
-  - Userstatistiken (Pumpen, Geld etc)
+  - Userstatistiken (Pumpen, Geld etc
+- Abrechnung
+  - Auch Teilbeträge
+- Sync an Cloud
+
+### Kann
+- Zufälliger Bild-Generator für Kegel-Bilder als Strafe für jedes Kegeln, so dass es bei jedem Kegeln neue Strafbilder gibt
 - Temporäres Spiel
 - Fuchsjagdmanagment
 - Andere kleinere Spiele (Tannenbaum, etc)
-- Abrechnung
-  - Auch Teilbeträge
 - PayPal Integration
 - NFC-Abbuchungen
 - Top und Protokollfunktionen
@@ -22,7 +27,9 @@
 - Accountverwaltung
 - Überlegung wie öffentliche Statistken abgerufen werden können (Zurücksetzbare URL oder Accounts)
 - Direkte Datenanbindung and die Kegelbahn 💯
-- Sync an Cloud
+
+
+# Weitere Ausführungen
 
 ## Technologiebasis
 
