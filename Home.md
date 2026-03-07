@@ -1,5 +1,19 @@
 # Ideensammlung
 
+## weitere Ideen 
+
+* Zufällige Reihenfolge für Abrechnung
+* Kassiererfunktion + Kassenstand + Trinkgeld
+* Schnapsrundenverwaltung
+* Reihenfolge pro Strafe (Pumpe+Glocke)
+* Abmeldung über App + automatische Strafenverwaltung
+* Couchsurfing-Feature
+* Strafenupdate möglich
+* König eintragen
+* Zeutpunkt der strafen erfassen
+* Individuelle Endpoints pP
+* offene Umfragen anzeigen
+
 ## Soll und Kann unterscheidungen
 ### Soll
 - Gruppenfunktion
